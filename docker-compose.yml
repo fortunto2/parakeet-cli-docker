@@ -1,0 +1,11 @@
+services:
+  parakeet-cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: parakeet-cli:local
+    volumes:
+      - ./models:/models:ro
+      - ./data:/data
+    # Example run: transcribe /data/sample.wav with TDT model files in /models/tdt
+    command: ["--model-dir", "/models/tdt", "--wav", "/data/sample.wav", "--json"]

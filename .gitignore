@@ -1,0 +1,7 @@
+/target/
+/models/
+/data/
+/output/
+*.wav
+*.mp3
+*.ogg
